@@ -19,3 +19,7 @@
 * Incorporate EC2/CodeDeploy tooling into RedLeader
 * Determine inter-server communication architecture (SQS?)
 * Build deployment capabilities into remote arbiter
+
+## GPU Support
+* Create AMI built with nvidia drivers correctly configured
+* Run docker image with nvidia-docker
