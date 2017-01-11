@@ -10,9 +10,9 @@
 * Rewrite using 3.5 syntax
 
 ## Executors
-* Configurable executor based on pipeline definition
 * Pipeline stage should use executor to execute
 * Remote Executor that wraps any local executor with a simple web server
+* Configurable executor based on pipeline definition
 
 ## Deployment
 * Create a local docker executor that runs a remote executor inside a docker environment locally
