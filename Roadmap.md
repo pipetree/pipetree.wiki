@@ -1,7 +1,10 @@
 # Project Roadmap
 
-## General Code Improvement
-* Tests for arbiter & other new code
+## Testing Improvement
+* Tests for arbiter
+* Tests for executor
+* Tests for artifact backend
+* Tests for futures
 
 ## Arbiter Improvement
 * Rewrite using 3.5 syntax
