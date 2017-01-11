@@ -10,6 +10,9 @@
 * Remote Executor that wraps any local executor with a simple web server
 
 ## Deployment
-* Run a remote executor inside a docker environment locally
+* Create a local docker executor that runs a remote executor inside a docker environment locally
 * Create S3 artifact backend, utilizing local file backend for local caching
-* Determine EC2 provisioning architecture
+* Determine EC2/CodeDeploy provisioning architecture
+* Incorporate EC2/CodeDeploy tooling into RedLeader
+* Determine inter-server communication architecture (SQS?)
+* Build deployment capabilities into remote arbiter
