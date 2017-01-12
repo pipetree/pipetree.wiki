@@ -10,7 +10,7 @@
 * Rewrite using 3.5 syntax
 
 ## Executors
-* Pipeline stage should use executor to execute
+* ~~Pipeline stage should use executor to execute~~
 * Remote Executor that wraps any local executor with a simple web server
 * Configurable executor based on pipeline definition
 
