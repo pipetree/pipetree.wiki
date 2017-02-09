@@ -12,8 +12,8 @@
 ## Executors
 * ~~Pipeline stage should use executor to execute~~
 * ~~Executor server that consumes pipeline stage definitions~~
-* SQS Remote Executor
-* Remote SQS Executor Server
+* ~~SQS Remote Executor~~
+* ~~Remote SQS Executor Server~~
 * Configurable executor based on pipeline definition (GPU/CPU. Not necessary now)
 
 ## Deployment
