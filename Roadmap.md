@@ -17,8 +17,8 @@
 * Configurable executor based on pipeline definition (GPU/CPU. Not necessary now)
 
 ## Deployment
-* Create S3 artifact backend, utilizing local file backend for local caching
-** Utilize DynamoDB for metadata storage
+~~* Create S3 artifact backend, utilizing local file backend for local caching~~
+~~** Utilize DynamoDB for metadata storage~~
 * Basic EC2/CodeDeploy support in RedLeader
 * Build RedLeader deployment capabilities into remote arbiter [Build Docker Image, Upload to ECR, pull down with CodeDeploy]
 
