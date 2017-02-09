@@ -22,6 +22,10 @@
 * Basic EC2/CodeDeploy support in RedLeader
 * Build RedLeader deployment capabilities into remote arbiter [Build Docker Image, Upload to ECR, pull down with CodeDeploy]
 
+## Restartable Stages
+* Restart a stage if its production started, but was interrupted
+* Utilize AWS spot instances to reduce cost of operation by 30-50%
+
 ## GPU Support
 * Create AMI built with nvidia drivers correctly configured
 * Run docker image with nvidia-docker
