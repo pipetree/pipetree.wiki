@@ -23,8 +23,12 @@
 * Build RedLeader deployment capabilities into remote arbiter [Build Docker Image, Upload to ECR, pull down with CodeDeploy]
 
 ## Restartable Stages
+* Define a restartable function artifact provider (user function takes references to input artifacts as well as all artifacts produced up until now). 
 * Restart a stage if its production started, but was interrupted
 * Utilize AWS spot instances to reduce cost of operation by 30-50%
+
+## Streaming Artifact Contents
+* Create ByteStream local file artifact provider
 
 ## GPU Support
 * Create AMI built with nvidia drivers correctly configured
