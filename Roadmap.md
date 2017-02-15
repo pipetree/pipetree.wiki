@@ -26,7 +26,8 @@
 ## Fanout
 * On fanout stages, generate input artifacts with metadata of the form: fanout_parameters: { stage_name_parameter_A: 42 }
 * Upon executing any stage, group input artifacts by the hash of their fanout_parameters. 
-* Create a new execution of the current stage for each group of input artifacts above. Each execution of the stage will retain these fanout_parameters for their output artifacts. 
+* Create a new execution of the current stage for each group of input artifacts above. Each execution of the stage will retain these fanout_parameters for their output artifacts.
+* Fanout types: GridSearch, Map
 
 ## Fan-in
 * Fan in simply eliminates one or more fanout_parameters from consideration when grouping. 
