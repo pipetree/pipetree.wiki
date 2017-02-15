@@ -42,6 +42,7 @@
 
 ## Lambda/t2.nano arbiter
 * Launch arbiter on lambda or t2.nano
+* CLI control: start/stop pipeline run will destroy arbiter server or stop lambda execution
 
 ## Code version management
 * Create versioned-code pipeline stage. Package & hash source directory, upload to S3. Executor will pull down new source directory when executing relevant stages.
