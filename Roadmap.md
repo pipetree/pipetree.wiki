@@ -1,10 +1,10 @@
 # Project Roadmap
 
 ## Testing Improvement
-* Tests for arbiter
-* Tests for executor
-* Tests for artifact backend
-* Tests for futures
+* Improve tests for arbiter
+* Improve tests for executor
+* Improve tests for artifact backend
+* Improve tests for futures
 
 ## Arbiter Improvement
 * ~~Rewrite using 3.5 syntax~~
@@ -18,8 +18,43 @@
 
 ## Deployment
 * ~~Create S3 artifact backend, utilizing local file backend for local caching, Utilize DynamoDB for metadata storage~~
-* Basic EC2/CodeDeploy support in RedLeader
-* Build RedLeader deployment capabilities into remote arbiter [Build Docker Image, Upload to ECR, pull down with CodeDeploy]
+* ~~Basic EC2/CodeDeploy support in RedLeader~~
+* Build Pipetree Cluster Functionality
+* Build & launch docker image on server
+* Eventually: Build image, upload to ECR, pull down to server
+
+## Fanout
+* On fanout stages, generate input artifacts with metadata of the form: fanout_parameters: { stage_name_parameter_A: 42 }
+* Upon executing any stage, group input artifacts by the hash of their fanout_parameters. 
+* Create a new execution of the current stage for each group of input artifacts above. Each execution of the stage will retain these fanout_parameters for their output artifacts. 
+
+## Fan-in
+* Fan in simply eliminates one or more fanout_parameters from consideration when grouping. 
+* For example, you could fan-in on stage_name_parameter_A and receive all input artifacts regardless of their value for that fan-in parameter. 
+
+## Monitoring
+* Record entire pipeline runs, storing references to stage runs within each.
+* CLI live output of stage progress, logs
+
+## Logging
+* Implement special pipetree.log functionality that ties a log message to a particular stage run.
+* Use CloudWatch logs for general output
+
+## Lambda/t2.nano arbiter
+* Launch arbiter on lambda or t2.nano
+
+## Code version management
+* Create versioned-code pipeline stage. Package & hash source directory, upload to S3. Executor will pull down new source directory when executing relevant stages.
+* Create github-versioned-code pipeline stage. Executor will pull down given branch and execute relevant stages.
+
+## Web Interface
+* View pipeline runs & aggregated artifact metadata for various stages
+* View stage run statistics (runtime, # artifacts produced, artifact sizes)
+* Easily observe how fanout parameters affect artifact metadata
+
+## Sandbox mode
+* Maybe local arbiter etc is enough? Basically need testing environment.
+* Spinup remote server with jupyter notebook
 
 ## Restartable Stages
 * Define a restartable function artifact provider (user function takes references to input artifacts as well as all artifacts produced up until now). 
