@@ -48,7 +48,7 @@
 
 ## Logging
 * Implement special pipetree.log functionality that ties a log message to a particular stage run.
-* Use CloudWatch logs for general output
+* ~~Use CloudWatch logs for general output~~
 
 ## Lambda/t2.nano arbiter
 * Launch arbiter on lambda or t2.nano
