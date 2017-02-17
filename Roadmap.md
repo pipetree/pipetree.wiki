@@ -23,6 +23,14 @@
 * Build & launch docker image on server
 * Eventually: Build image, upload to ECR, pull down to server
 
+## Deployment & Pipeline Runs
+* DynamoDB Storage of Pipeline Runs
+* CLI Support for pipetree cluster launch [cluster_config.json]
+* CLI Support for pipetree cluster run [pipeline.json]
+* CLI Support for pipetree run [pipeline.json]
+* Refinement of local file sourcing
+* Refinement of executor argument passing
+
 ## Fanout
 * On fanout stages, generate input artifacts with metadata of the form: fanout_parameters: { stage_name_parameter_A: 42 }
 * Upon executing any stage, group input artifacts by the hash of their fanout_parameters. 
