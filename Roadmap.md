@@ -55,8 +55,8 @@
 * CLI control: start/stop pipeline run will destroy arbiter server or stop lambda execution
 
 ## Code version management
-* Create versioned-code pipeline stage. Package & hash source directory, upload to S3. Executor will pull down new source directory when executing relevant stages.
-* Create github-versioned-code pipeline stage. Executor will pull down given branch and execute relevant stages.
+* Create versioned-code pipeline stage. Package & hash source directory, forming artifact that gets fed into executor stage. 
+* Create github-versioned-code pipeline stage. Same as above, but utilizes github commit hash rather than code hash. 
 
 ## Web Interface
 * View pipeline runs & aggregated artifact metadata for various stages
