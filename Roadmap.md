@@ -42,6 +42,10 @@
 * Fan in simply eliminates one or more fanout_parameters from consideration when grouping. 
 * For example, you could fan-in on stage_name_parameter_A and receive all input artifacts regardless of their value for that fan-in parameter. 
 
+## Cluster update functionality
+* Redleader update stack functionality
+* Incorporate into pipetree/cluster and CLI
+
 ## Monitoring
 * Record entire pipeline runs, storing references to stage runs within each.
 * CLI live output of stage progress, logs
