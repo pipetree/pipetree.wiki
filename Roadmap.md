@@ -19,9 +19,9 @@
 ## Deployment
 * ~~Create S3 artifact backend, utilizing local file backend for local caching, Utilize DynamoDB for metadata storage~~
 * ~~Basic EC2/CodeDeploy support in RedLeader~~
-* Build Pipetree Cluster Functionality
-* Build & launch docker image on server
-* Eventually: Build image, upload to ECR, pull down to server
+* ~~Build Pipetree Cluster Functionality~~
+* ~~Build & launch docker image on server~~
+* ~~Eventually: Build image, upload to docker hub, pull down to server~~
 
 ## Deployment & Pipeline Runs
 * DynamoDB Storage of Pipeline Runs
