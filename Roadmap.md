@@ -5,6 +5,7 @@
 * Improve tests for executor
 * Improve tests for artifact backend
 * Improve tests for futures
+* Testing: wait for code deploy app to deploy (redleader codedeploy manager new functionality), then test a task
 
 ## Arbiter Improvement
 * ~~Rewrite using 3.5 syntax~~
@@ -23,15 +24,18 @@
 * ~~Build & launch docker image on server~~
 * ~~Eventually: Build image, upload to docker hub, pull down to server~~
 
-## Deployment & Pipeline Runs
-* DynamoDB Storage of Pipeline Runs
-* Testing: wait for code deploy app to deploy (redleader codedeploy manager new functionality), then send message
+## CLI
 * ~~CLI Support for pipetree cluster create/destroy~~
 * ~~CLI Support for pipetree cluster run~~
-* CLI support for pipetree cluster logs
+* ~~CLI support for pipetree cluster logs~~
+
+## Pipeline runs
+* DynamoDB Storage of Pipeline Runs
+* `pipetree cluster run` should output a unique pipeline run ID
 
 ## Usability
-* Automatically create cloudwatch log group pipetreeContainerLogs
+* ~~Redleader prettify resource names (hash -> english dict lookup)~~
+* ~~Automatically create cloudwatch log group pipetreeContainerLogs~~
 * Refinement of local file sourcing
 * Refinement of executor argument passing
 
