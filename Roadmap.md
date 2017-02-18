@@ -15,7 +15,6 @@
 * ~~Executor server that consumes pipeline stage definitions~~
 * ~~SQS Remote Executor~~
 * ~~Remote SQS Executor Server~~
-* Configurable executor based on pipeline definition (GPU/CPU. Not necessary now)
 
 ## Deployment
 * ~~Create S3 artifact backend, utilizing local file backend for local caching, Utilize DynamoDB for metadata storage~~
