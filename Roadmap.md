@@ -26,9 +26,11 @@
 ## Deployment & Pipeline Runs
 * DynamoDB Storage of Pipeline Runs
 * Testing: wait for code deploy app to deploy (redleader codedeploy manager new functionality), then send message
-* CLI Support for pipetree cluster launch [cluster_config.json]
-* CLI Support for pipetree cluster run [pipeline.json]  -- show cloudwatch logs
-* CLI Support for pipetree run [pipeline.json]
+* ~~CLI Support for pipetree cluster create/destroy~~
+* ~~CLI Support for pipetree cluster run~~
+* CLI support for pipetree cluster logs
+
+## Usability
 * Refinement of local file sourcing
 * Refinement of executor argument passing
 
