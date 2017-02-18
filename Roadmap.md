@@ -31,6 +31,7 @@
 * CLI support for pipetree cluster logs
 
 ## Usability
+* Automatically create cloudwatch log group pipetreeContainerLogs
 * Refinement of local file sourcing
 * Refinement of executor argument passing
 
