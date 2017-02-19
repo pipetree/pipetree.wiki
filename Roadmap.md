@@ -35,8 +35,8 @@
 ## Usability
 * ~~Redleader prettify resource names (hash -> english dict lookup)~~
 * ~~Automatically create cloudwatch log group pipetreeContainerLogs~~
-* Refinement of local file sourcing
-* Refinement of executor argument passing
+* ~~Refinement of local file sourcing~~
+* ~~Refinement of executor argument passing~~
 
 ## Fanout
 * On fanout stages, generate input artifacts with metadata of the form: fanout_parameters: { stage_name_parameter_A: 42 }
@@ -81,9 +81,6 @@
 * Define a restartable function artifact provider (user function takes references to input artifacts as well as all artifacts produced up until now). 
 * Restart a stage if its production started, but was interrupted
 * Utilize AWS spot instances to reduce cost of operation by 30-50%
-
-## Streaming Artifact Contents
-* Create ByteStream local file artifact provider
 
 ## GPU Support
 * Create AMI built with nvidia drivers correctly configured
