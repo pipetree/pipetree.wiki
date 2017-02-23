@@ -28,7 +28,6 @@
 * ~~CLI Support for pipetree cluster run~~
 * ~~CLI support for pipetree cluster logs~~
 
-
 ## Usability
 * ~~Redleader prettify resource names (hash -> english dict lookup)~~
 * ~~Automatically create cloudwatch log group pipetreeContainerLogs~~
@@ -40,7 +39,12 @@
 * DynamoDB Storage of Pipeline Runs
 * `pipetree cluster run` should output a unique pipeline run ID
 * pipetree cluster list should list artifacts with stats
-* Local files, parameter and grid search types should be produced locally.
+
+
+## Local/Cluster
+* Allow local computer to function as node in cluster
+* Local files, parameter and grid search artifacts should be produced locally.
+
 
 ## Fanout
 * ~~On fanout stages, generate input artifacts with metadata of the form: fanout_parameters: { stage_name_parameter_A: 42 }~~
