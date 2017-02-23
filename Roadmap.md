@@ -28,11 +28,6 @@
 * ~~CLI Support for pipetree cluster run~~
 * ~~CLI support for pipetree cluster logs~~
 
-## Pipeline runs
-* DynamoDB Storage of Pipeline Runs
-* `pipetree cluster run` should output a unique pipeline run ID
-* pipetree cluster list should list artifacts with stats
-* Local files, parameter and grid search types should be produced locally.
 
 ## Usability
 * ~~Redleader prettify resource names (hash -> english dict lookup)~~
@@ -40,10 +35,17 @@
 * ~~Refinement of local file sourcing~~
 * ~~Refinement of executor argument passing~~
 
+
+## Pipeline runs
+* DynamoDB Storage of Pipeline Runs
+* `pipetree cluster run` should output a unique pipeline run ID
+* pipetree cluster list should list artifacts with stats
+* Local files, parameter and grid search types should be produced locally.
+
 ## Fanout
 * ~~On fanout stages, generate input artifacts with metadata of the form: fanout_parameters: { stage_name_parameter_A: 42 }~~
 * ~~Upon executing any stage, group input artifacts by the hash of their fanout_parameters. ~~
-*~~ Create a new execution of the current stage for each group of input artifacts above. Each execution of the stage will retain these fanout_parameters for their output artifacts.~~
+* ~~Create a new execution of the current stage for each group of input artifacts above. Each execution of the stage will retain these fanout_parameters for their output artifacts.~~
 * Fanout types: GridSearch, Map
 
 ## Fan-in
