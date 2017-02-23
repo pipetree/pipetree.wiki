@@ -7,6 +7,10 @@
 * Improve tests for futures
 * Testing: wait for code deploy app to deploy (redleader codedeploy manager new functionality), then test a task
 
+
+## Code Quality Improvement
+* Create, pass around AWSContexts
+
 ## Arbiter Improvement
 * ~~Rewrite using 3.5 syntax~~
 
