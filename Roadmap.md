@@ -9,7 +9,7 @@
 
 
 ## Code Quality Improvement
-* Create, pass around AWSContexts
+* Create, pass around AWSManagers
 
 ## Arbiter Improvement
 * ~~Rewrite using 3.5 syntax~~
