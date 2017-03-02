@@ -42,15 +42,15 @@
 
 ## Local/Cluster
 * Eventually: Allow local computer to function as node in cluster
-* Local files, parameter and grid search artifacts should be produced locally.
+* **Local files, parameter and grid search artifacts should be produced locally**.
 
 
 ## Pipeline runs
-* `pipetree pipeline inspect` should yield real-time status for all stages.
-* `pipetree pipeline inspect` should also broadly display artifact info (like `pipetree artifacts inspect`)
+* **`pipetree pipeline inspect` should yield real-time status for all stages.**
+* **`pipetree pipeline inspect` should also broadly display artifact info (like `pipetree artifacts inspect`)**
 
 * ~~`pipetree cluster run` should output a unique pipeline run ID~~
-*  ?DynamoDB Storage of Pipeline Runs?
+* DynamoDB Storage of Pipeline Runs [prevent duplicate runs, allow inspection of metadata]
 
 
 ## Final artifact inspection
@@ -70,10 +70,6 @@
 ## Cluster update functionality
 * Redleader update stack functionality
 * Incorporate into pipetree/cluster and CLI
-
-## Monitoring
-* Record entire pipeline runs, storing references to stage runs within each.
-* CLI live output of stage progress, logs
 
 ## Logging
 * Implement special pipetree.log functionality that ties a log message to a particular stage run.
