@@ -39,15 +39,22 @@
 * ~~Refinement of executor argument passing~~
 
 
-## Pipeline runs
-* DynamoDB Storage of Pipeline Runs
-* `pipetree cluster run` should output a unique pipeline run ID
-* pipetree cluster list should list artifacts with stats
-
 
 ## Local/Cluster
-* Allow local computer to function as node in cluster
+* Eventually: Allow local computer to function as node in cluster
 * Local files, parameter and grid search artifacts should be produced locally.
+
+
+## Pipeline runs
+* `pipetree pipeline inspect` should yield real-time status for all stages.
+* `pipetree pipeline inspect` should also broadly display artifact info (like `pipetree artifacts inspect`)
+
+* ~~`pipetree cluster run` should output a unique pipeline run ID~~
+*  ?DynamoDB Storage of Pipeline Runs?
+
+
+## Final artifact inspection
+* `pipetree artifacts inspect` should list artifact info (# artifacts, sizes) & metadata (max/min/mean/last) for various stage runs (identified by time and pipeline run ID)
 
 
 ## Fanout
